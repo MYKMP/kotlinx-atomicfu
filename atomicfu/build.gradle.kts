@@ -34,6 +34,8 @@ kotlin {
     mingwX64()
     watchosDeviceArm64()
 
+    ohosArm64()
+
     // Deprecated
     @Suppress("DEPRECATION") //https://github.com/Kotlin/kotlinx-atomicfu/issues/207
     linuxArm32Hfp()
@@ -138,6 +140,16 @@ kotlin {
                 implementation("org.jetbrains.kotlin:kotlin-test-junit")
                 implementation(libs.junit.junit)
             }
+        }
+
+        // Configure ohosArm64 to depend on nativeUnixLikeMain for POSIX implementation
+        val nativeUnixLikeMain by getting
+        val nativeUnixLikeTest by getting
+        val ohosArm64Main by getting {
+            dependsOn(nativeUnixLikeMain)
+        }
+        val ohosArm64Test by getting {
+            dependsOn(nativeUnixLikeTest)
         }
     }
 

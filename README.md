@@ -1,4 +1,6 @@
-# AtomicFU 
+> 本仓库是 MYKMP 对 [Kotlin/kotlinx-atomicfu](https://github.com/Kotlin/kotlinx-atomicfu) 的二次开发 fork，在上游基础上新增了鸿蒙（HarmonyOS / OpenHarmony）平台支持。发布说明见 [README_mykmp_zh.md](README_mykmp_zh.md)。
+
+# AtomicFU
 
 [![Kotlin Beta](https://kotl.in/badges/beta.svg)](https://kotlinlang.org/docs/components-stability.html)
 [![JetBrains official project](https://jb.gg/badges/official.svg)](https://confluence.jetbrains.com/display/ALL/JetBrains+on+GitHub)
